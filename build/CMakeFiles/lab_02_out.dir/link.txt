@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/lab_02_out.dir/main.cpp.o -o lab_02_out  liblab_02_lib.a 

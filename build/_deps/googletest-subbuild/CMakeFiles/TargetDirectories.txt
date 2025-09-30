@@ -1,0 +1,3 @@
+/home/lipton/mai_oop_lab_02/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+/home/lipton/mai_oop_lab_02/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+/home/lipton/mai_oop_lab_02/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir
